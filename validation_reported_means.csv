@@ -1,0 +1,10 @@
+Specimen,Reference_table,Source_model,Power_W,Speed_mm_s,Hatch_mm,Measured_mean
+S1,Table 7,RSM,244,502,0.08,0.991
+S2,Table 7,RSM,327,1343,0.08,0.994
+S3,Table 7,RSM,314,1245,0.08,0.995
+RF-1,Table 6,RF,250,500,0.1,0.988
+RF-2,Table 6,RF,250,1250,0.1,0.993
+RF-3,Table 6,RF,250,1250,0.12,0.989
+GPR-1,Table 6,GPR,400,1250,0.12,0.992
+GPR-2,Table 6,GPR,400,500,0.08,0.989
+GPR-3,Table 6,GPR,400,500,0.12,0.973
